@@ -1,0 +1,284 @@
+driver_number,abbreviation,driver_name,team,team_index,lap,lap_time_s,lap_time_string,pit_stop,sector1_s,sector2_s,sector3_s,speed1_kph,speed2_kph,speed3_kph,tod_hour,tod_minute,tod_second,tod_millisecond,tod_s,q_segment,q_window_source
+1,Vet,S. Vettel,Red Bull-Renault,1,1,,22:01:48,0,,,,,,,22,1,48,0,79308.0,,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,2,,22:03:55,0,,49.866,42.336,270.4,249.8,248.4,22,3,55,0,79435.0,,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,3,107.137,1:47.137,0,28.597,42.089,36.451,288,268.9,249,22,5,42,137,79542.137,Q1,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,4,106.397,1:46.397,0,28.518,41.503,36.376,288,269.4,249.2,22,7,28,534,79648.534,Q1,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,5,141.568,2:21.568,1,36.573,54.156,50.839,247.5,246.3,,22,9,50,102,79790.102,Q1,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,6,1256.613,20:56.613,0,,46.851,38.275,276.8,262.8,253.7,22,30,46,715,81046.715,,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,7,104.931,1:44.931,0,28.079,40.986,35.866,287.8,269.7,250.8,22,32,31,646,81151.646,Q2,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,8,,INCOMPLETE,1,,,,8,,,22,34,11,646,81251.646,Q2,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,9,1570.199,26:10.199,0,,46.145,42.958,284.4,255.9,254.9,22,58,41,845,82721.845,,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,10,104.381,1:44.381,0,28.04,40.781,35.56,287.9,269.7,250.1,23,0,26,226,82826.226,Q3,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,11,130.261,2:10.261,1,31.338,47.777,51.146,272.8,255.1,,23,2,36,487,82956.487,Q3,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,12,194.173,3:14.173,0,,46.409,42.668,286.5,265.3,255.3,23,5,50,660,83150.66,Q3,inferred_gaps
+1,Vet,S. Vettel,Red Bull-Renault,1,13,,INCOMPLETE,1,28.029,45.031,,287.8,241,,23,8,43,660,83323.66,,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,1,,22:02:07,0,,,,,,,22,2,7,0,79327.0,,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,2,,22:04:09,0,,47.44,41.188,253.6,260.8,247.4,22,4,10,0,79450.0,Q1,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,3,108.118,1:48.118,0,28.845,42.182,37.091,287.9,269.2,242.8,22,5,58,118,79558.118,Q1,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,4,116.983,1:56.983,0,28.804,46.571,41.608,287.6,246,250,22,7,55,101,79675.101,Q1,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,5,107.332,1:47.332,0,28.719,41.865,36.748,287.6,269.1,245.2,22,9,42,433,79782.433,Q1,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,6,129.412,2:09.412,1,33.393,47.117,48.902,276.7,249.4,,22,11,51,845,79911.845,Q1,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,7,1097.283,18:17.283,0,,49.869,40.562,265.6,257.6,251.8,22,30,9,128,81009.128,,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,8,105.651,1:45.651,0,28.381,41.158,36.112,287.6,267.6,246.8,22,31,54,779,81114.779,Q2,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,9,,INCOMPLETE,1,33.232,,,286.3,,,22,34,7,779,81247.779,Q2,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,10,1595.382,26:35.382,0,,54.899,46.119,235.6,180.3,251,22,58,30,161,82710.161,,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,11,105.378,1:45.378,0,28.214,41.065,36.099,287.8,270,248,23,0,15,539,82815.539,Q3,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,12,128.404,2:08.404,1,31.713,45.887,50.804,282.5,251.3,,23,2,23,943,82943.943,Q3,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,13,189.365,3:09.365,0,98.362,49.801,41.202,249.2,245.6,252.3,23,5,33,308,83133.308,Q3,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,14,104.732,1:44.732,0,27.935,40.968,35.829,287.7,269.3,251.1,23,7,18,40,83238.04,Q3,inferred_gaps
+2,Web,M. Webber,Red Bull-Renault,1,15,,INCOMPLETE,1,36.488,56.347,,194,181,,23,10,31,40,83431.04,,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,1,,22:02:12,0,,,,,,,22,2,12,0,79332.0,,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,2,,22:04:20,0,,49.085,41.85,250.1,248.6,249,22,4,20,0,79460.0,Q1,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,3,107.014,1:47.014,0,28.517,41.826,36.671,292.3,268.1,246.9,22,6,7,14,79567.014,Q1,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,4,119.448,1:59.448,0,30.958,44.713,43.777,285,257.8,251.4,22,8,6,462,79686.462,Q1,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,5,118.557,1:58.557,1,28.425,44.884,45.248,295.1,258.3,,22,10,5,19,79805.019,Q1,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,6,1186.195,19:46.195,0,,47.681,42.27,269.5,252.1,251.5,22,29,51,214,80991.214,,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,7,106.829,1:46.829,0,28.476,41.811,36.542,291.5,267.6,249.6,22,31,38,43,81098.043,Q2,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,8,,INCOMPLETE,1,30.843,,,278.7,,,22,33,49,43,81229.043,Q2,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,9,771.068,12:51.068,0,,47.47,39.463,255.7,248.1,253.1,22,44,29,111,81869.111,Q2,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,10,207.131,3:27.131,1,28.125,41.073,,293.3,264.3,,22,47,56,242,82076.242,Q2,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,11,624.923,10:24.923,0,,49.11,49.464,272.7,255.3,252.9,22,58,21,165,82701.165,,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,12,104.809,1:44.809,0,28.149,40.832,35.828,295.5,270.2,250.8,23,0,5,974,82805.974,Q3,inferred_gaps
+3,Ham,L. Hamilton,McLaren-Mercedes,2,13,125.751,2:05.751,1,30.947,46.345,48.459,292.1,252.3,,23,2,11,725,82931.725,Q3,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,1,,22:02:18,0,,,,,,,22,2,18,0,79338.0,,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,2,,22:04:29,0,,52.352,42.91,287.4,252.1,245.3,22,4,29,0,79469.0,Q1,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,3,106.993,1:46.993,0,28.668,41.544,36.781,294.2,271,245.9,22,6,16,993,79576.993,Q1,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,4,134.271,2:14.271,0,35.877,56.554,41.84,255.3,250.3,250.4,22,8,31,264,79711.264,Q1,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,5,106.956,1:46.956,0,28.615,41.639,36.702,295,272.9,243.9,22,10,18,220,79818.22,Q1,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,6,133.229,2:13.229,1,33.129,48.169,51.931,286.3,244.6,,22,12,31,449,79951.449,Q1,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,7,1068.877,17:48.877,0,,53.45,45.046,271.9,246.1,249.2,22,30,20,326,81020.326,,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,8,105.472,1:45.472,0,28.375,40.795,36.302,294,269.8,240.1,22,32,5,798,81125.798,Q2,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,9,,INCOMPLETE,1,35.756,,,168,,,22,34,21,798,81261.798,Q2,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,10,1568.225,26:08.225,0,,52.58,45.11,273.6,254.5,248.1,22,58,14,23,82694.023,,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,11,104.928,1:44.928,0,28.298,40.688,35.942,292.9,269.2,247.1,22,59,58,951,82798.951,Q3,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,12,126.913,2:06.913,1,31.804,46.237,48.872,290.8,269.7,,23,2,5,864,82925.864,Q3,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,13,214.974,3:34.974,0,,51.244,44.709,273,251.9,251,23,5,40,838,83140.838,Q3,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,14,104.804,1:44.804,0,28.171,40.74,35.893,294.5,269.6,248.9,23,7,25,642,83245.642,Q3,inferred_gaps
+4,But,J. Button,McLaren-Mercedes,2,15,,INCOMPLETE,1,38.942,52.801,,213.8,243.1,,23,10,37,642,83437.642,,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,1,,22:02:53,0,,,,,,,22,2,53,0,79373.0,,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,2,,22:04:51,0,,46.022,40.404,286.4,264,250.6,22,4,50,0,79490.0,Q1,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,3,126.676,2:06.676,0,28.584,45.779,52.313,297.5,197.8,247,22,6,57,676,79617.676,Q1,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,4,107.054,1:47.054,0,28.514,41.798,36.742,298.3,269.5,243.8,22,8,44,730,79724.73,Q1,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,5,134.679,2:14.679,1,34.649,48.521,51.509,168.4,223.7,,22,10,59,409,79859.409,Q1,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,6,1198.487,19:58.487,0,,48.718,41.719,278.6,257.9,254,22,30,57,896,81057.896,,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,7,105.779,1:45.779,0,28.091,41.258,36.43,298.7,270,244.3,22,32,43,675,81163.675,Q2,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,8,,INCOMPLETE,1,,,,8,,,22,34,23,675,81263.675,Q2,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,9,1534.003,25:34.003,0,,52.905,47.777,272.5,252.6,253.4,22,58,17,678,82697.678,,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,10,105.518,1:45.518,0,28.156,41.16,36.202,298.9,270.2,246.7,23,0,3,196,82803.196,Q3,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,11,126.61,2:06.610,1,30.742,47.438,48.43,295,258.3,,23,2,9,806,82929.806,Q3,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,12,216.343,3:36.343,0,,48.65,47.756,293.9,255.2,255,23,5,46,149,83146.149,Q3,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,13,104.874,1:44.874,0,28.026,40.84,36.008,299.9,269.8,247.1,23,7,31,23,83251.023,Q3,inferred_gaps
+5,Alo,F. Alonso,Ferrari,3,14,,INCOMPLETE,1,37.441,52.167,,236.4,190.2,,23,10,41,23,83441.023,,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,1,,22:02:57,0,,,,,,,22,2,57,0,79377.0,,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,2,,22:04:58,0,,48.336,41.485,289.8,267.7,252.4,22,4,58,0,79498.0,Q1,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,3,107.945,1:47.945,0,28.544,42.093,37.308,298.9,269.7,243.6,22,6,46,945,79606.945,Q1,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,4,124.857,2:04.857,0,32.232,50.565,42.06,276.4,213.3,253.5,22,8,51,802,79731.802,Q1,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,5,122.676,2:02.676,1,28.556,45.857,48.263,298.1,259.4,,22,10,54,478,79854.478,Q1,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,6,1307.913,21:47.913,0,,48.41,40.377,272.7,227.2,253.8,22,32,42,391,81162.391,Q2,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,7,,INCOMPLETE,1,,,,7,,,22,34,22,391,81262.391,Q2,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,8,463.826,7:43.826,0,,46.922,39.371,261.5,226.3,254.4,22,40,26,217,81626.217,Q2,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,9,105.955,1:45.955,0,28.181,41.49,36.284,298.5,269.1,247.8,22,42,11,172,81731.172,Q2,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,10,141.094,2:21.094,1,36.498,52.258,52.338,214.4,214,,22,44,32,266,81872.266,Q2,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,11,832.376,13:52.376,0,,50.996,53.56,273.9,258.6,253.8,22,58,24,642,82704.642,,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,12,119.699,1:59.699,1,28.193,42.546,48.96,298.8,267.8,,23,0,24,341,82824.341,Q3,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,13,281.24,4:41.240,0,,45.921,38.625,272.3,248.5,255.9,23,5,5,581,83105.581,Q3,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,14,105.8,1:45.800,0,28.053,41.341,36.406,300.1,269.1,245.4,23,6,51,381,83211.381,Q3,inferred_gaps
+6,Mas,F. Massa,Ferrari,3,15,,INCOMPLETE,1,35.849,53.452,,199.7,177.4,,23,10,0,381,83400.381,,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,1,,22:03:23,0,,,,,,,22,3,23,0,79403.0,,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,2,,22:05:25,0,,47.342,40.354,260.9,254.7,234.7,22,5,25,0,79525.0,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,3,117.663,1:57.663,0,30.439,46.639,40.585,278.2,251.3,246.9,22,7,23,663,79643.663,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,4,109.014,1:49.014,0,28.904,42.345,37.765,298.7,269.7,243.4,22,9,12,677,79752.677,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,5,128.9,2:08.900,0,33.457,53.775,41.668,237.5,254,247.9,22,11,21,577,79881.577,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,6,108.819,1:48.819,0,28.875,42.27,37.674,299,268.1,243.8,22,13,10,396,79990.396,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,7,130.661,2:10.661,1,33.399,48.691,48.571,259.1,252.5,,22,15,21,57,80121.057,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,8,,INCOMPLETE,1,,,,8,,,22,17,1,57,80221.057,Q1,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,9,1541.872,25:41.872,0,,49.57,40.773,268,251.3,252.1,22,41,2,929,81662.929,Q2,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,10,106.043,1:46.043,0,28.302,41.204,36.537,297.9,268.5,245.6,22,42,48,972,81768.972,Q2,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,11,139.938,2:19.938,1,34.547,52.945,52.446,206.9,216.2,,22,45,8,910,81908.91,Q2,inferred_gaps
+7,Msc,M. Schumacher,Mercedes,4,12,,INCOMPLETE,1,,54.57,,207.7,245.9,,22,47,43,910,82063.91,Q2,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,1,,22:03:18,0,,,,,,,22,3,18,0,79398.0,,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,2,,22:05:19,0,,45.496,40.313,289.9,262.2,251.2,22,5,19,0,79519.0,Q1,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,3,107.733,1:47.733,0,28.594,42.069,37.07,299.8,271.6,244.3,22,7,7,733,79627.733,Q1,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,4,132.511,2:12.511,0,34.162,53.118,45.231,263.6,124.5,251.8,22,9,20,244,79760.244,Q1,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,5,107.688,1:47.688,0,28.858,41.983,36.847,299.4,271.2,243.9,22,11,7,932,79867.932,Q1,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,6,137.875,2:17.875,1,33.635,47.043,57.197,278.9,236.3,,22,13,25,807,80005.807,Q1,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,7,1634.459,27:14.459,0,,46.073,39.256,280.3,258.2,254.8,22,40,40,266,81640.266,Q2,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,8,106.405,1:46.405,0,28.358,41.35,36.697,298.4,271.1,247.4,22,42,26,671,81746.671,Q2,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,9,140.594,2:20.594,1,32.736,54.149,53.709,267.3,222.7,,22,44,47,265,81887.265,Q2,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,10,1193.569,19:53.569,0,,48.349,39.658,261.4,262.3,254,23,4,40,834,83080.834,Q3,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,11,106.013,1:46.013,0,28.182,41.366,36.465,298.5,271.6,248.1,23,6,26,847,83186.847,Q3,inferred_gaps
+8,Ros,N. Rosberg,Mercedes,4,12,,INCOMPLETE,1,36.754,56.732,,189.6,185.7,,23,9,39,847,83379.847,,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,1,,22:01:57,0,,,,,,,22,1,57,0,79317.0,,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,2,,22:04:02,0,,50.018,41.363,284.7,253.6,247.7,22,4,2,0,79442.0,,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,3,110.442,1:50.442,0,29.319,42.813,38.31,293.3,266.9,241.9,22,5,52,442,79552.442,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,4,126.556,2:06.556,0,30.302,51.807,44.447,235.7,206.4,244.6,22,7,58,998,79678.998,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,5,110.22,1:50.220,0,29.3,43.068,37.852,294.5,265.2,241.4,22,9,49,218,79789.218,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,6,125.709,2:05.709,1,31.708,46.192,47.809,273.3,258,,22,11,54,927,79914.927,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,7,335.357,5:35.357,0,,51.61,41.068,241.9,248.5,248.9,22,17,30,284,80250.284,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,8,120.527,2:00.527,0,28.923,48.341,43.263,295,224.9,249.4,22,19,30,811,80370.811,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,9,108.861,1:48.861,0,28.974,42.39,37.497,295,266.7,243.4,22,21,19,672,80479.672,Q1,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,10,137.066,2:17.066,1,33.84,53.3,49.926,242,213.1,,22,23,36,738,80616.738,,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,11,,INCOMPLETE,1,,53.946,,246.9,150.9,,22,26,10,738,80770.738,,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,12,1205.876,20:05.876,0,,51.368,41.76,233,225.5,248.4,22,43,42,614,81822.614,Q2,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,13,108.662,1:48.662,0,28.953,41.937,37.772,292.7,266.9,243.6,22,45,31,276,81931.276,Q2,inferred_gaps
+9,XXX,B. Senna,Lotus Renault,5,14,381.706,6:21.706,1,35.107,50.132,,213.8,199,,22,51,52,982,82312.982,,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,1,,22:02:26,0,,,,,,,22,2,26,0,79346.0,,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,2,,22:04:41,0,,49.791,48.774,259.4,243.9,248.1,22,4,41,0,79481.0,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,3,111.147,1:51.147,0,29.758,43.041,38.348,298.1,269.1,241.6,22,6,32,147,79592.147,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,4,110.968,1:50.968,0,29.745,43.056,38.167,297.1,269.1,241.9,22,8,23,115,79703.115,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,5,111.102,1:51.102,0,29.614,43.235,38.253,296.9,268.3,241.8,22,10,14,217,79814.217,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,6,125.198,2:05.198,1,30.436,46.657,48.105,271.9,254.6,,22,12,19,415,79939.415,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,7,358.751,5:58.751,0,,47.437,41.178,255,260.1,251.1,22,18,18,166,80298.166,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,8,109.835,1:49.835,0,28.939,42.418,38.478,295.4,267.7,242.2,22,20,8,1,80408.001,Q1,inferred_gaps
+10,Pet,V. Petrov,Lotus Renault,5,9,135.816,2:15.816,1,33.502,48.484,53.83,263.3,153.5,,22,22,23,817,80543.817,,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,1,,22:00:34,0,,,,,,,22,0,34,0,79234.0,,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,2,,22:02:41,0,,49.3,42.854,246.1,261.5,246.6,22,2,41,0,79361.0,,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,3,111.042,1:51.042,0,29.349,43.557,38.136,294.5,268,246.1,22,4,32,42,79472.042,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,4,119.293,1:59.293,0,32.553,46.767,39.973,250.7,266,250.4,22,6,31,335,79591.335,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,5,110.039,1:50.039,0,29.269,42.854,37.916,296.9,269.7,248.5,22,8,21,374,79701.374,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,6,129.228,2:09.228,1,32.981,47.017,49.23,257.2,208.8,,22,10,30,602,79830.602,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,7,285.094,4:45.094,0,,48.086,42.237,244.1,258.7,248,22,15,15,696,80115.696,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,8,108.061,1:48.061,0,28.874,42.098,37.089,294.1,268.6,250.3,22,17,3,757,80223.757,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,9,229.031,3:49.031,1,33.548,50.294,,232.1,247.6,,22,20,52,788,80452.788,Q1,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,10,528.381,8:48.381,0,,48.36,42.356,246.4,256.9,248.3,22,29,41,169,80981.169,,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,11,108.781,1:48.781,0,29.031,42.442,37.308,293.1,267.3,249.3,22,31,29,950,81089.95,Q2,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,12,,INCOMPLETE,1,32.213,,,267.5,,,22,33,41,950,81221.95,Q2,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,13,766.668,12:46.668,0,,48.095,42.034,254.2,262,251.1,22,44,16,618,81856.618,Q2,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,14,108.082,1:48.082,0,28.794,42.265,37.023,293.9,268.1,251.8,22,46,4,700,81964.7,Q2,inferred_gaps
+11,Bar,R. Barrichello,Williams-Cosworth,6,15,135.453,2:15.453,1,32.133,50.694,52.626,231.9,211.7,,22,48,20,153,82100.153,,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,1,,22:00:56,0,,,,,,,22,0,56,0,79256.0,,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,2,,22:03:02,0,,48.642,42.838,265,261.5,246.9,22,3,2,0,79382.0,,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,3,109.893,1:49.893,0,29.172,42.821,37.9,294.1,269.1,245.3,22,4,52,893,79492.893,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,4,129.628,2:09.628,0,36.616,48.073,44.939,225.9,261.8,249,22,7,2,521,79622.521,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,5,115.435,1:55.435,0,29.726,43.507,42.202,292.2,271.9,237.1,22,8,57,956,79737.956,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,6,124.483,2:04.483,1,30.177,45.568,48.738,289.9,263.9,,22,11,2,439,79862.439,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,7,286.743,4:46.743,0,,48.235,41.332,276.4,256.8,248.9,22,15,49,182,80149.182,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,8,120.968,2:00.968,0,29.321,46.238,45.409,290.1,229.9,246.1,22,17,50,150,80270.15,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,9,109.831,1:49.831,0,29.052,42.976,37.803,294.3,267.9,245.1,22,19,39,981,80379.981,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,10,109.71,1:49.710,0,29.076,42.692,37.942,294.1,269.7,243.4,22,21,29,691,80489.691,Q1,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,11,141.541,2:21.541,1,34.409,48.276,58.856,238.3,225,,22,23,51,232,80631.232,,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,12,366.186,6:06.186,0,,46.503,40.348,275.8,256.8,247.4,22,29,57,418,80997.418,,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,13,109.645,1:49.645,0,29.052,42.66,37.933,292.6,268,239.2,22,31,47,63,81107.063,Q2,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,14,,INCOMPLETE,1,31.848,,,256.1,,,22,33,59,63,81239.063,Q2,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,15,774.943,12:54.943,0,,50.942,44.193,244.1,162.5,245.7,22,44,42,6,81882.006,Q2,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,16,108.27,1:48.270,0,28.854,42.223,37.193,292.2,268.5,243.1,22,46,30,276,81990.276,Q2,inferred_gaps
+12,Mal,P. Maldonado,Williams-Cosworth,6,17,125.804,2:05.804,1,32.18,45.314,48.31,258.9,263.8,,22,48,36,80,82116.08,,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,1,,22:02:16,0,,,,,,,22,2,16,0,79336.0,,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,2,,22:04:23,0,,50.11,42.451,250.1,243.4,250.4,22,4,24,0,79464.0,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,3,109.388,1:49.388,0,29.073,42.51,37.805,295,273,245.3,22,6,13,388,79573.388,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,4,121.654,2:01.654,0,32.587,48.741,40.326,233.5,246.2,249.4,22,8,15,42,79695.042,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,5,109.602,1:49.602,0,28.867,42.71,38.025,295.7,273,243.7,22,10,4,644,79804.644,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,6,125.376,2:05.376,1,30.609,46.865,47.902,289.8,251.1,,22,12,10,20,79930.02,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,7,325.669,5:25.669,0,,53.033,40.723,204.5,252.1,253.5,22,17,35,689,80255.689,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,8,107.952,1:47.952,0,28.564,42.26,37.128,295.1,268.5,247.6,22,19,23,641,80363.641,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,9,131.174,2:11.174,1,33.165,49.161,48.848,243.2,249.6,,22,21,34,815,80494.815,Q1,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,10,534.746,8:54.746,0,,46.563,41.82,265.3,260.7,254.9,22,30,29,561,81029.561,,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,11,107.97,1:47.970,0,28.668,42.07,37.232,295.4,272.1,247.4,22,32,17,531,81137.531,Q2,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,12,,INCOMPLETE,1,,,,12,,,22,33,57,531,81237.531,Q2,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,13,763.614,12:43.614,0,,47.265,40.321,274.8,262.2,251.5,22,45,1,145,81901.145,Q2,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,14,107.093,1:47.093,0,28.562,41.696,36.835,295.4,272.2,248,22,46,48,238,82008.238,Q2,inferred_gaps
+14,Sut,A. Sutil,Force India-Mercedes,7,15,132.488,2:12.488,1,33.097,49.065,50.326,229.9,231,,22,49,0,726,82140.726,,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,1,,22:01:20,0,,,,,,,22,1,20,0,79280.0,,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,2,,22:03:22,0,,48.083,41.348,278.4,263.3,250.3,22,3,22,0,79402.0,,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,3,109.24,1:49.240,0,29.078,42.682,37.48,294.7,272.4,243.2,22,5,11,240,79511.24,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,4,124.775,2:04.775,0,32.373,49.864,42.538,240.2,261.8,251.2,22,7,16,15,79636.015,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,5,109.003,1:49.003,0,28.891,42.608,37.504,295.4,271.4,246.2,22,9,5,18,79745.018,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,6,125.169,2:05.169,1,30.952,46.237,47.98,290.1,259.5,,22,11,10,187,79870.187,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,7,325.124,5:25.124,0,,47.148,40.018,288,263,250.9,22,16,35,311,80195.311,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,8,108.022,1:48.022,0,28.619,42.35,37.053,294.3,269.2,247.8,22,18,23,333,80303.333,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,9,126.407,2:06.407,1,31.406,46.2,48.801,284.2,260.9,,22,20,29,740,80429.74,Q1,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,10,593.058,9:53.058,0,,48.849,46.625,285.4,264.2,253.1,22,30,22,798,81022.798,,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,11,107.702,1:47.702,0,28.556,42.113,37.033,295.1,270.8,246.6,22,32,10,500,81130.5,Q2,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,12,,INCOMPLETE,1,32.145,,,261.8,,,22,34,22,500,81262.5,Q2,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,13,825.582,13:45.582,0,,47.322,40.871,293.3,262.5,253.8,22,45,56,82,81956.082,Q2,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,14,107.486,1:47.486,0,28.469,42.2,36.817,295.1,270,248,22,47,44,568,82064.568,Q2,inferred_gaps
+15,Dir,P. Di resta,Force India-Mercedes,7,15,142.699,2:22.699,1,35.224,54.787,52.688,172.3,189.3,,22,50,7,267,82207.267,,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,1,,22:01:11,0,,,,,,,22,1,11,0,79271.0,,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,2,,22:03:17,0,,48.793,40.55,274.7,254.5,251.2,22,3,17,0,79397.0,,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,3,109.097,1:49.097,0,29.054,42.694,37.349,292.2,267.3,247.9,22,5,6,97,79506.097,Q1,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,4,134.326,2:14.326,1,32.195,50.868,51.263,243.3,168.4,,22,7,20,423,79640.423,Q1,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,5,515.643,8:35.643,0,,49.55,45.769,233.9,223.6,251.6,22,15,56,66,80156.066,Q1,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,6,108.054,1:48.054,0,28.822,42.051,37.181,292.1,268.2,249.1,22,17,44,120,80264.12,Q1,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,7,131.932,2:11.932,1,32.261,49.243,50.428,258.2,257.1,,22,19,56,52,80396.052,Q1,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,8,700.357,11:40.357,0,,50.008,40.216,252.6,248.7,251.2,22,31,36,409,81096.409,Q2,inferred_gaps
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,9,,INCOMPLETE,1,28.697,,,292.5,,,22,33,45,409,81225.409,Q2,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,1,,22:00:48,0,,,,,,,22,0,48,0,79248.0,,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,2,,22:02:47,0,,44.729,41.814,284.1,257,249.2,22,2,48,0,79368.0,,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,3,110.066,1:50.066,0,29.189,42.825,38.052,292.1,267.1,218.2,22,4,38,66,79478.066,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,4,125.486,2:05.486,0,32.369,50.194,42.923,282.5,157.1,248.9,22,6,43,552,79603.552,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,5,110.176,1:50.176,0,29.579,42.791,37.806,292.7,269.3,247.8,22,8,33,728,79713.728,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,6,136.385,2:16.385,1,33.366,49.292,53.727,240.2,239,,22,10,50,113,79850.113,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,7,271.15,4:31.150,0,,48.706,42.934,278.3,255.9,247.9,22,15,21,263,80121.263,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,8,107.717,1:47.717,0,28.954,41.903,36.86,291.9,267.9,247.8,22,17,8,980,80228.98,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,9,135.579,2:15.579,1,34.408,50.111,51.06,236,221.8,,22,19,24,559,80364.559,Q1,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,10,787.059,13:07.059,0,,44.527,42.017,170,259.6,248.5,22,32,31,618,81151.618,Q2,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,11,,INCOMPLETE,1,,,,11,,,22,34,11,618,81251.618,Q2,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,12,799.648,13:19.648,0,,44.275,41.015,284.6,261.5,251.8,22,45,51,266,81951.266,Q2,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,13,107.616,1:47.616,0,28.709,42.057,36.85,293,267.2,245,22,47,38,882,82058.882,Q2,inferred_gaps
+17,Per,S. Perez,Sauber-Ferrari,8,14,159.987,2:39.987,1,40.313,57.637,62.037,193,139.4,,22,50,18,869,82218.869,,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,1,,22:02:21,0,,,,,,,22,2,21,0,79341.0,,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,2,,22:04:31,0,,52.802,43.518,256.9,243.1,247.7,22,4,30,0,79470.0,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,3,110.802,1:50.802,0,29.487,43.232,38.083,299.3,270.9,246.8,22,6,21,802,79581.802,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,4,118.269,1:58.269,0,29.243,48.979,40.047,300,251.8,250.8,22,8,20,71,79700.071,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,5,110.857,1:50.857,0,29.285,43.307,38.265,299.4,270.8,242.8,22,10,10,928,79810.928,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,6,123.477,2:03.477,1,30.021,45.898,47.558,305,265.2,,22,12,14,405,79934.405,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,7,281.642,4:41.642,0,,46.791,40.204,280.6,264.7,250.8,22,16,56,47,80216.047,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,8,108.753,1:48.753,0,28.87,42.313,37.57,300.3,272.1,246.6,22,18,44,800,80324.8,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,9,132.629,2:12.629,1,29.082,50.855,52.692,299.5,190.3,,22,20,57,429,80457.429,Q1,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,10,1371.024,22:51.024,0,,48.075,41.125,267.9,220.1,251.8,22,43,48,453,81828.453,Q2,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,11,108.634,1:48.634,0,28.825,42.403,37.406,299,271,249.7,22,45,37,87,81937.087,Q2,inferred_gaps
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,12,143.204,2:23.204,1,33.927,52.431,56.846,228.2,254,,22,48,0,291,82080.291,Q2,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,1,,22:01:45,0,,,,,,,22,1,45,0,79305.0,,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,2,,22:03:44,0,,47.93,39.599,289.6,253.8,247,22,3,45,0,79425.0,,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,3,110.428,1:50.428,0,29.408,42.985,38.035,299.1,271,245.2,22,5,35,428,79535.428,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,4,110.748,1:50.748,0,29.3,43.14,38.308,300.8,272.1,240.2,22,7,26,176,79646.176,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,5,129.971,2:09.971,1,29.879,50.086,50.006,299.5,194.5,,22,9,36,147,79776.147,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,6,357.704,5:57.704,0,,50.477,41.237,232.4,227.8,249.1,22,15,33,851,80133.851,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,7,109.588,1:49.588,0,29.139,42.604,37.845,301.9,271,245.9,22,17,23,439,80243.439,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,8,137.448,2:17.448,1,35.2,51.72,50.528,261.9,253.9,,22,19,40,887,80380.887,Q1,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,9,1413.245,23:33.245,0,,51.621,41.89,229.6,225.9,244.1,22,43,14,132,81794.132,Q2,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,10,109.862,1:49.862,0,29.228,42.766,37.868,298.5,270.9,244.2,22,45,3,994,81903.994,Q2,inferred_gaps
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,11,140.687,2:20.687,1,31.942,56.12,52.625,179,197.4,,22,47,24,681,82044.681,Q2,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,1,,22:05:28,0,,,,,,,22,5,28,0,79528.0,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,2,,22:07:32,0,,49.614,43.587,267.7,260.3,237,22,7,32,0,79652.0,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,3,110.948,1:50.948,0,29.555,43.299,38.094,291.1,263.2,238.5,22,9,23,948,79763.948,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,4,129.23,2:09.230,1,31.811,47.399,50.02,268.7,249.4,,22,11,33,178,79893.178,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,5,442.885,7:22.885,0,,52.216,45.839,238.6,244.4,239.2,22,18,56,63,80336.063,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,6,111.114,1:51.114,0,29.603,43.427,38.084,290.7,264.9,238.7,22,20,47,177,80447.177,Q1,inferred_gaps
+20,Kov,H. Kovalainen,Team Lotus,10,7,135.82,2:15.820,1,34.204,49.33,52.286,231.2,212.8,,22,23,2,997,80582.997,,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,1,,22:06:07,0,,,,,,,22,6,7,0,79567.0,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,2,,22:08:09,0,,47.154,41.648,266.9,241,238.5,22,8,8,0,79688.0,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,3,111.514,1:51.514,0,29.861,43.434,38.219,291.3,264.5,238,22,10,0,514,79800.514,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,4,125.059,2:05.059,1,29.888,44.995,50.176,290.4,246.2,,22,12,5,573,79925.573,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,5,365.948,6:05.948,0,,46.601,40.685,288.6,247.3,239.9,22,18,11,521,80291.521,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,6,111.012,1:51.012,0,29.767,43.082,38.163,289.6,263.8,237.5,22,20,2,533,80402.533,Q1,inferred_gaps
+21,Tru,J. Trulli,Team Lotus,10,7,147.688,2:27.688,1,34.207,53.033,60.448,194.5,143.5,,22,22,30,221,80550.221,,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,1,,22:07:13,0,,,,,,,22,7,13,0,79633.0,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,2,,22:09:22,0,,50.093,43.788,287.9,262.9,239.4,22,9,21,0,79761.0,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,3,112.617,1:52.617,0,29.829,43.995,38.793,291.8,266.4,240.3,22,11,14,617,79874.617,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,4,129.673,2:09.673,1,32.69,47.655,49.328,290.7,264.3,,22,13,24,290,80004.29,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,5,354.573,5:54.573,0,,47.77,41.103,287.7,262.5,240.4,22,19,18,863,80358.863,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,6,112.404,1:52.404,0,29.838,43.858,38.708,291.8,265.9,241.3,22,21,11,267,80471.267,Q1,inferred_gaps
+22,Ric,D. Ricciardo,HRT-Cosworth,11,7,,INCOMPLETE,1,38.771,57.678,,183.4,168.5,,22,24,27,267,80667.267,,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,1,,22:03:33,0,,,,,,,22,3,33,0,79413.0,,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,2,,22:05:46,0,,52.398,44.201,227,258.9,238.1,22,5,46,0,79546.0,Q1,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,3,112.81,1:52.810,0,29.966,44.078,38.766,287.5,266.9,238.2,22,7,39,810,79659.81,Q1,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,4,137.008,2:17.008,1,30.497,50.498,56.013,287,180.5,,22,9,56,818,79796.818,Q1,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,5,534.453,8:54.453,0,,51.176,44.865,260.6,260.1,238.6,22,18,51,271,80331.271,Q1,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,6,112.921,1:52.921,0,29.997,43.754,39.17,287.4,265.7,237.7,22,20,44,192,80444.192,Q1,inferred_gaps
+23,Liu,V. Liuzzi,HRT-Cosworth,11,7,151.768,2:31.768,1,41.069,55.5,55.199,177.2,183.7,,22,23,15,960,80595.96,,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,1,,22:02:29,0,,,,,,,22,2,29,0,79349.0,,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,2,,22:04:45,0,,54.465,44.642,244.5,192.4,239.2,22,4,45,0,79485.0,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,3,112.829,1:52.829,0,29.865,44.102,38.862,287.8,266,239,22,6,38,829,79598.829,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,4,125.446,2:05.446,0,36.619,48.149,40.678,252.9,257.3,238.6,22,8,44,275,79724.275,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,5,123.49,2:03.490,1,29.881,44.849,48.76,287.7,222.4,,22,10,47,765,79847.765,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,6,493.078,8:13.078,0,,47.672,44.248,269.1,221.2,241.2,22,19,0,843,80340.843,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,7,112.154,1:52.154,0,29.661,43.768,38.725,287.7,266,240.5,22,20,52,997,80452.997,Q1,inferred_gaps
+24,Glo,T. Glock,Virgin Cosworth,12,8,138.942,2:18.942,1,35.798,52.578,50.566,248.3,211.6,,22,23,11,939,80591.939,,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,1,,22:03:00,0,,,,,,,22,3,0,0,79380.0,,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,2,,22:05:11,0,,52.19,43.016,243.7,152.6,234.4,22,5,11,0,79511.0,Q1,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,3,113.577,1:53.577,0,29.984,44.262,39.331,287.3,265.3,234.7,22,7,5,577,79625.577,Q1,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,4,133.245,2:13.245,1,31.97,49.203,52.072,275.4,260.1,,22,9,18,822,79758.822,Q1,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,5,586.634,9:46.634,0,,49.507,43.927,225.3,259.8,239.6,22,19,5,456,80345.456,Q1,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,6,112.363,1:52.363,0,29.72,44.044,38.599,287.3,264.7,237.2,22,20,57,819,80457.819,Q1,inferred_gaps
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,7,136.4,2:16.400,1,35.723,48.143,52.534,270.4,203.4,,22,23,14,219,80594.219,,inferred_gaps

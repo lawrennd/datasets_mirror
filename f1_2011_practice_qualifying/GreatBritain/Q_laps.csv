@@ -1,0 +1,341 @@
+driver_number,abbreviation,driver_name,team,team_index,lap,lap_time_s,lap_time_string,pit_stop,sector1_s,sector2_s,sector3_s,speed1_kph,speed2_kph,speed3_kph,tod_hour,tod_minute,tod_second,tod_millisecond,tod_s,q_segment,q_window_source
+1,Vet,S. Vettel,Red Bull-Renault,1,1,,13:00:54,0,,,,,,,13,0,54,0,46854.0,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,2,,13:02:42,0,,43.843,29.403,266.7,241,247.1,13,2,41,0,46961.0,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,3,94.846,1:34.846,0,29.951,39.079,25.816,303,251.1,247.9,13,4,16,846,47056.846,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,4,93.555,1:33.555,0,29.603,38.339,25.613,303,252.3,247.8,13,5,50,401,47150.401,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,5,102.736,1:42.736,0,29.55,43.444,29.742,262.7,241.9,249.9,13,7,33,137,47253.137,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,6,92.977,1:32.977,0,29.395,38.042,25.54,304.3,251.8,249.4,13,9,6,114,47346.114,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,7,109.062,1:49.062,1,35.505,46.374,27.183,121.1,241.3,,13,10,55,176,47455.176,Q1,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,8,1131.875,18:51.875,0,,54.181,31.271,218.3,207.1,212,13,29,47,51,48587.051,,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,9,107.878,1:47.878,0,34.402,45.587,27.889,249,240,229.5,13,31,34,929,48694.929,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,10,100.765,1:40.765,0,31.784,42.607,26.374,299.5,250,245.2,13,33,15,694,48795.694,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,11,97.146,1:37.146,1,30.563,40.849,25.734,290,240.5,,13,34,52,840,48892.84,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,12,181.215,3:01.215,0,,42.349,26.776,275.9,245.6,253.1,13,37,54,55,49074.055,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,13,92.379,1:32.379,0,29.173,37.85,25.356,302.7,252.5,249,13,39,26,434,49166.434,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,14,107.777,1:47.777,0,33.666,44.81,29.301,250.1,226.3,251.1,13,41,14,211,49274.211,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,15,95.924,1:35.924,1,28.95,37.686,29.288,304.5,252.2,,13,42,50,135,49370.135,Q2,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,16,536.158,8:56.158,0,,43.254,26.702,278.9,239.9,252.8,13,51,46,293,49906.293,Q3,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,17,90.431,1:30.431,0,28.615,36.879,24.937,305,254.9,246.5,13,53,16,724,49996.724,Q3,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,18,105.479,1:45.479,1,34.716,45.769,24.994,244.9,220.5,,13,55,2,203,50102.203,Q3,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,19,254.302,4:14.302,0,,43.094,28.9,278.9,241.1,251.6,13,59,16,505,50356.505,Q3,sessionTimes.m
+1,Vet,S. Vettel,Red Bull-Renault,1,20,121.077,2:01.077,1,33.391,52.896,34.79,199.3,180.7,,14,1,17,582,50477.582,,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,1,,13:01:17,0,,,,,,,13,1,17,0,46877.0,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,2,,13:02:58,0,,41.232,29.275,294.9,243.5,240,13,2,59,0,46979.0,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,3,94.096,1:34.096,0,29.905,38.552,25.639,301.9,251.4,247,13,4,33,96,47073.096,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,4,100.771,1:40.771,0,29.8,42.135,28.836,303.1,241.2,247.9,13,6,13,867,47173.867,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,5,93.044,1:33.044,0,29.548,38.147,25.349,302.8,248.6,245.9,13,7,46,911,47266.911,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,6,101.988,1:41.988,0,31.702,42.018,28.268,285.9,236.7,249.4,13,9,28,899,47368.899,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,7,92.67,1:32.670,0,29.609,37.873,25.188,301.8,250.1,247.1,13,11,1,569,47461.569,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,8,97.17,1:37.170,1,31.85,,,290.3,,,13,12,38,739,47558.739,Q1,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,9,1067.376,17:47.376,0,,51.301,28.326,242.6,226.9,224.8,13,30,26,115,48626.115,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,10,100.475,1:40.475,0,31.774,42.663,26.038,286.8,248.1,243.9,13,32,6,590,48726.59,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,11,95.098,1:35.098,0,29.887,39.65,25.561,303.2,252.4,245.5,13,33,41,688,48821.688,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,12,98.185,1:38.185,1,31.846,41.014,25.325,295.3,247.5,,13,35,19,873,48919.873,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,13,185.696,3:05.696,0,,42.396,26.7,296.2,245.2,250.5,13,38,25,569,49105.569,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,14,91.673,1:31.673,0,29.255,37.419,24.999,302.6,253.4,248.1,13,39,57,242,49197.242,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,15,110.375,1:50.375,1,34.709,44.229,31.437,269,209.7,,13,41,47,617,49307.617,Q2,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,16,602.469,10:02.469,0,,43.108,28.523,265.6,240,254.7,13,51,50,86,49910.086,Q3,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,17,90.399,1:30.399,0,28.525,37.05,24.824,304.9,254.8,247.4,13,53,20,485,50000.485,Q3,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,18,106.74,1:46.740,1,32.721,46.413,27.606,266.5,230,,13,55,7,225,50107.225,Q3,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,19,239.691,3:59.691,0,,43.131,31.386,286.7,237.5,251.7,13,59,6,916,50346.916,Q3,sessionTimes.m
+2,Web,M. Webber,Red Bull-Renault,1,20,120.232,2:00.232,1,28.866,54,37.366,304.2,166.6,,14,1,7,148,50467.148,,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,1,,13:00:09,0,,,,,,,13,0,9,0,46809.0,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,2,,13:01:58,0,,43.085,32.426,266.4,232.7,247,13,1,59,0,46919.0,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,3,95.375,1:35.375,0,29.915,39.12,26.34,299.8,252,243.6,13,3,34,375,47014.375,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,4,98.858,1:38.858,0,31.562,39.779,27.517,295.4,248.9,249.8,13,5,13,233,47113.233,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,5,94.257,1:34.257,0,29.701,38.64,25.916,301.5,253.7,245.4,13,6,47,490,47207.49,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,6,99.563,1:39.563,0,30.262,41.369,27.932,286.5,238.9,252,13,8,27,53,47307.053,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,7,93.581,1:33.581,0,29.639,38.366,25.576,300.2,254.9,247.5,13,10,0,634,47400.634,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,8,94.084,1:34.084,1,31.04,,,282,,,13,11,34,718,47494.718,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,9,247.091,4:07.091,1,,50.917,41.198,247,157.7,,13,15,41,809,47741.809,Q1,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,10,846.85,14:06.850,0,,48.829,30.647,245.1,223.5,239.6,13,29,48,659,48588.659,,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,11,102.753,1:42.753,0,31.579,42.942,28.232,291.8,242,232.3,13,31,31,412,48691.412,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,12,104.536,1:44.536,1,32.953,,,283.8,,,13,33,15,948,48795.948,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,13,230.49,3:50.490,0,,44.537,28.114,282.8,236.2,252.8,13,37,6,438,49026.438,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,14,92.505,1:32.505,0,29.093,38.086,25.326,301,257.8,245.9,13,38,38,943,49118.943,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,15,100.982,1:40.982,0,31.428,42.191,27.363,295,241.2,254.1,13,40,19,925,49219.925,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,16,94.217,1:34.217,1,29.276,,,301,,,13,41,54,142,49314.142,Q2,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,17,600.472,10:00.472,0,,42.613,31.881,284.5,243.6,254,13,51,54,614,49914.614,Q3,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,18,92.376,1:32.376,0,29.013,37.919,25.444,300.5,256.5,248.8,13,53,26,990,50006.99,Q3,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,19,97.111,1:37.111,1,30.501,,,296.4,,,13,55,4,101,50104.101,Q3,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,20,233.016,3:53.016,0,,43.752,28.297,277.4,236.8,246.4,13,58,57,117,50337.117,Q3,sessionTimes.m
+3,Ham,L. Hamilton,McLaren-Mercedes,2,21,96.302,1:36.302,1,29.16,38.053,29.089,300.8,231.9,,14,0,33,419,50433.419,,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,1,,13:00:11,0,,,,,,,13,0,11,0,46811.0,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,2,,13:02:01,0,,42.788,33.851,277.7,237.3,243.7,13,2,1,0,46921.0,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,3,95.786,1:35.786,0,30.077,39.505,26.204,300.4,251.5,242.1,13,3,37,786,47017.786,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,4,98.577,1:38.577,0,30.234,39.994,28.349,300.5,253.7,248.9,13,5,16,363,47116.363,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,5,94.664,1:34.664,0,29.824,39.073,25.767,301.5,253.6,246.1,13,6,51,27,47211.027,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,6,105.244,1:45.244,0,33.035,42.891,29.318,285.3,243,248.5,13,8,36,271,47316.271,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,7,94.23,1:34.230,0,29.775,38.781,25.674,300.6,252.5,247.5,13,10,10,501,47410.501,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,8,101.664,1:41.664,1,32.128,41.475,28.061,294.9,240.5,,13,11,52,165,47512.165,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,9,273.915,4:33.915,1,,66.062,42.625,166.8,124.1,,13,16,26,80,47786.08,Q1,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,10,850.959,14:10.959,0,,45.179,29.366,279.8,237.3,232.9,13,30,37,39,48637.039,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,11,101.74,1:41.740,0,31.517,42.322,27.901,290.1,244.5,234.9,13,32,18,779,48738.779,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,12,108.712,1:48.712,1,36.005,46.368,26.339,277.7,235.9,,13,34,7,491,48847.491,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,13,231.427,3:51.427,0,,43.375,29.041,245.6,240.2,249.3,13,37,58,918,49078.918,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,14,93.108,1:33.108,0,29.238,38.44,25.43,300.5,255.5,246.2,13,39,32,26,49172.026,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,15,105.922,1:45.922,0,34.564,42.491,28.867,280.4,247.7,253.7,13,41,17,948,49277.948,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,16,92.273,1:32.273,0,29.031,38.063,25.179,302.9,256.3,248.6,13,42,50,221,49370.221,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,17,112.823,1:52.823,1,33.224,45.575,34.024,248.8,232.9,,13,44,43,44,49483.044,Q2,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,18,446.629,7:26.629,0,,42.968,31.477,291.1,239.9,253.9,13,52,9,673,49929.673,Q3,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,19,91.898,1:31.898,0,29.008,37.695,25.195,301.6,256.9,248.7,13,53,41,571,50021.571,Q3,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,20,106.344,1:46.344,1,36.041,45.091,25.212,231.8,244,,13,55,27,915,50127.915,Q3,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,21,190.837,3:10.837,0,,41.629,29.254,294.9,245.9,231.8,13,58,38,752,50318.752,Q3,sessionTimes.m
+4,But,J. Button,McLaren-Mercedes,2,22,121.399,2:01.399,1,34.173,49.499,37.727,172.5,165.6,,14,0,40,151,50440.151,,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,1,,13:00:17,0,,,,,,,13,0,17,0,46817.0,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,2,,13:02:04,0,,41.069,35.663,299.2,243.4,245,13,2,4,0,46924.0,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,3,93.741,1:33.741,0,29.673,38.037,26.031,302.8,253.2,243.4,13,3,38,741,47018.741,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,4,101.236,1:41.236,0,30.108,39.707,31.421,300.2,243,247.5,13,5,19,977,47119.977,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,5,138.294,2:18.294,0,29.343,75.985,32.966,303.5,242.8,249,13,7,38,271,47258.271,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,6,96.183,1:36.183,0,29.68,38.465,28.038,304.5,246.5,246.2,13,9,14,454,47354.454,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,7,93.066,1:33.066,0,29.508,38.178,25.38,304.7,253.5,245.5,13,10,47,520,47447.52,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,8,92.986,1:32.986,0,29.573,38.016,25.397,303.7,250.1,245.4,13,12,20,506,47540.506,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,9,96.344,1:36.344,1,30.186,,,296.9,,,13,13,56,850,47636.85,Q1,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,10,1040.029,17:20.029,1,,,,255.7,,,13,31,16,879,48676.879,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,11,229.212,3:49.212,0,,42.282,28.169,280.4,224.1,243.1,13,35,6,91,48906.091,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,12,97.612,1:37.612,0,30.608,40.021,26.983,301,243.4,252.3,13,36,43,703,49003.703,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,13,91.727,1:31.727,0,28.886,37.638,25.203,302.3,252.8,245.3,13,38,15,430,49095.43,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,14,104.713,1:44.713,0,29.197,43.513,32.003,287.5,234.7,250.9,13,40,0,143,49200.143,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,15,92.025,1:32.025,0,28.992,37.66,25.373,303.1,256.1,244.2,13,41,32,168,49292.168,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,16,113.288,1:53.288,1,32.696,47.333,33.259,229.6,193.4,,13,43,25,456,49405.456,Q2,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,17,518.705,8:38.705,0,,44.544,36.452,282.3,234.2,255.8,13,52,4,161,49924.161,Q3,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,18,90.516,1:30.516,0,28.614,36.897,25.005,304.8,257.7,246.2,13,53,34,677,50014.677,Q3,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,19,100.312,1:40.312,1,30.882,41.914,27.516,284.7,237.9,,13,55,14,989,50114.989,Q3,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,20,213.655,3:33.655,0,,42.928,35.988,299,241.7,245,13,58,48,644,50328.644,Q3,sessionTimes.m
+5,Alo,F. Alonso,Ferrari,3,21,114.19,1:54.190,1,31.356,47.068,35.766,271.6,201.9,,14,0,42,834,50442.834,,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,1,,13:00:38,0,,,,,,,13,0,38,0,46838.0,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,2,,13:02:20,0,,40.035,31.185,272.7,243.6,249.4,13,2,19,0,46939.0,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,3,93.754,1:33.754,0,29.712,38.14,25.902,304.9,254.2,245,13,3,53,754,47033.754,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,4,98.077,1:38.077,0,29.632,38.383,30.062,304,247,244.5,13,5,31,831,47131.831,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,5,96.578,1:36.578,0,29.581,40.292,26.705,304.3,247.9,253.1,13,7,8,409,47228.409,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,6,92.924,1:32.924,0,29.418,37.955,25.551,304.3,253.1,246.1,13,8,41,333,47321.333,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,7,98.248,1:38.248,0,31.348,40.86,26.04,282.1,248.5,254.2,13,10,19,581,47419.581,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,8,92.76,1:32.760,0,29.408,37.923,25.429,303.9,248.8,246.4,13,11,52,341,47512.341,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,9,94.703,1:34.703,1,31.494,,,284,,,13,13,27,44,47607.044,Q1,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,10,1503.329,25:03.329,0,,40.058,28.737,292.3,246.6,254.1,13,38,30,373,49110.373,Q2,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,11,91.64,1:31.640,0,28.93,37.471,25.239,302.7,252.3,247.3,13,40,2,13,49202.013,Q2,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,12,97.726,1:37.726,1,29.093,42.184,26.449,279.1,211.5,,13,41,39,739,49299.739,Q2,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,13,633.935,10:33.935,0,,40.62,31.847,258.1,227,257,13,52,13,674,49933.674,Q3,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,14,91.124,1:31.124,0,28.805,37.081,25.238,303.6,255.5,245.6,13,53,44,798,50024.798,Q3,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,15,99.965,1:39.965,1,31.433,42.773,25.759,260.6,240.5,,13,55,24,763,50124.763,Q3,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,16,216.14,3:36.140,0,,40.456,29.352,296.4,204.5,254.1,13,59,0,903,50340.903,Q3,sessionTimes.m
+6,Mas,F. Massa,Ferrari,3,17,103.191,1:43.191,1,28.916,38.178,36.097,306,188.7,,14,0,44,94,50444.094,,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,1,,13:00:48,0,,,,,,,13,0,48,0,46848.0,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,2,,13:02:31,0,,41.356,29.573,244.8,242,242.9,13,2,32,0,46952.0,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,3,95.356,1:35.356,0,30.107,39.151,26.098,308.8,249,242.8,13,4,7,356,47047.356,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,4,96.645,1:36.645,0,29.896,39.024,27.725,307.9,251.1,244.2,13,5,44,1,47144.001,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,5,99.766,1:39.766,0,29.861,42.277,27.628,308.5,238.3,250.2,13,7,23,767,47243.767,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,6,94.16,1:34.160,0,29.592,38.499,26.069,308.6,253.7,243.7,13,8,57,927,47337.927,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,7,95.652,1:35.652,1,31.203,,,291.3,,,13,10,33,579,47433.579,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,8,228.199,3:48.199,1,,47.377,30.967,273.6,218.8,,13,14,21,778,47661.778,Q1,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,9,906.848,15:06.848,0,,50.131,30.09,239.5,209.3,236.2,13,29,28,626,48568.626,,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,10,102.471,1:42.471,0,31.931,42.552,27.988,293,242.2,231.7,13,31,11,97,48671.097,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,11,111.931,1:51.931,1,36.871,48.764,26.296,252.9,221,,13,33,3,28,48783.028,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,12,277.176,4:37.176,0,,44.914,27.942,270.8,237.1,244.7,13,37,40,204,49060.204,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,13,93.052,1:33.052,0,29.354,38.355,25.343,307.1,255,246.3,13,39,13,256,49153.256,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,14,100.502,1:40.502,0,30.928,43.044,26.53,281.9,245.1,252.5,13,40,53,758,49253.758,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,15,92.656,1:32.656,0,29.196,38.118,25.342,308.6,255.7,246,13,42,25,414,49345.414,Q2,sessionTimes.m
+7,Msc,M. Schumacher,Mercedes,4,16,108.025,1:48.025,1,35.184,,,238.6,,,13,44,13,439,49453.439,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,1,,13:00:41,0,,,,,,,13,0,41,0,46841.0,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,2,,13:02:26,0,,41.096,33.672,279.5,242.3,239.3,13,2,26,0,46946.0,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,3,94.963,1:34.963,0,30.007,38.904,26.052,309.9,255,243.5,13,4,1,963,47041.963,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,4,106.879,1:46.879,0,30.448,40.934,35.497,301.9,248.3,243.2,13,5,48,842,47148.842,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,5,101.779,1:41.779,0,29.76,42.326,29.693,307.7,227,247.4,13,7,30,621,47250.621,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,6,94.186,1:34.186,0,29.814,38.604,25.768,309.1,254.7,245.9,13,9,4,807,47344.807,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,7,105.525,1:45.525,1,35.625,,,286.7,,,13,10,50,332,47450.332,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,8,221.568,3:41.568,1,,40.506,34.912,302.4,245.9,,13,14,31,900,47671.9,Q1,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,9,863.977,14:23.977,0,,45.146,29.505,262.9,230.1,216.2,13,28,55,877,48535.877,,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,10,113.745,1:53.745,1,34.653,46.826,32.266,275.2,219,,13,30,49,622,48649.622,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,11,440.536,7:20.536,0,,41.708,30.073,279.2,236.7,221.5,13,38,10,158,49090.158,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,12,104.667,1:44.667,0,32.216,42.206,30.245,280.5,239.8,250.9,13,39,54,825,49194.825,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,13,92.295,1:32.295,0,29.121,37.936,25.238,307.6,258.5,247.7,13,41,26,120,49286.12,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,14,99.597,1:39.597,1,29.305,40.065,30.227,309.5,205.5,,13,43,5,717,49385.717,Q2,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,15,533.356,8:53.356,0,,43.559,35.889,269.2,229.7,251.9,13,51,59,73,49919.073,Q3,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,16,92.209,1:32.209,0,29.153,37.711,25.345,308.1,257.3,247.7,13,53,31,282,50011.282,Q3,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,17,105.902,1:45.902,1,33.444,44.894,27.564,192,227.5,,13,55,17,184,50117.184,Q3,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,18,205.833,3:25.833,0,,41.944,33.597,291,244.8,243.2,13,58,43,17,50323.017,Q3,sessionTimes.m
+8,Ros,N. Rosberg,Mercedes,4,19,103.205,1:43.205,1,28.912,37.604,36.689,309.5,251.9,,14,0,26,222,50426.222,,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,1,,13:00:51,0,,,,,,,13,0,51,0,46851.0,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,2,,13:02:35,0,,42.207,29.39,283.6,246.1,246.4,13,2,35,0,46955.0,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,3,95.915,1:35.915,0,29.887,39.719,26.309,306.3,250.2,242.1,13,4,11,915,47051.915,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,4,103.036,1:43.036,0,30.249,40.913,31.874,305.6,245,247.5,13,5,54,951,47154.951,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,5,100.609,1:40.609,0,29.76,42.89,27.959,305.7,244.7,243.8,13,7,35,560,47255.56,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,6,95.132,1:35.132,0,29.781,39.161,26.19,306.2,252.7,242.8,13,9,10,692,47350.692,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,7,98.07,1:38.070,1,31.046,,,288.5,,,13,10,48,762,47448.762,Q1,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,8,1106.365,18:26.365,0,,48.462,27.777,204,220.5,233.8,13,29,15,127,48555.127,,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,9,101.657,1:41.657,0,31.788,43.494,26.375,264.7,249.5,240.9,13,30,56,784,48656.784,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,10,98.512,1:38.512,0,30.887,41.53,26.095,298,249.6,244.6,13,32,35,296,48755.296,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,11,95.767,1:35.767,1,29.985,,,306.9,,,13,34,11,63,48851.063,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,12,232.557,3:52.557,0,,46.459,30.207,256.7,221.1,249.1,13,38,3,620,49083.62,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,13,94.129,1:34.129,0,29.392,38.864,25.873,305.6,251.5,247.1,13,39,37,749,49177.749,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,14,102.278,1:42.278,0,31.266,41.563,29.449,279,209.9,251.9,13,41,20,27,49280.027,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,15,93.805,1:33.805,0,29.495,38.567,25.743,307.6,250,243.4,13,42,53,832,49373.832,Q2,sessionTimes.m
+9,Hei,N. Heidfeld,Lotus Renault,5,16,110.853,1:50.853,1,34.129,45.914,30.81,256.4,213.8,,13,44,44,685,49484.685,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,1,,13:00:56,0,,,,,,,13,0,56,0,46856.0,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,2,,13:02:50,0,,48.161,32.755,260.6,232.1,235.6,13,2,49,0,46969.0,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,3,98.648,1:38.648,0,31.43,40.839,26.379,294.1,246.4,246.9,13,4,28,648,47068.648,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,4,97.021,1:37.021,0,30.662,39.134,27.225,302.9,249.3,243.1,13,6,5,669,47165.669,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,5,94.766,1:34.766,0,29.964,38.793,26.009,304.8,253.9,244.3,13,7,40,435,47260.435,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,6,99.472,1:39.472,0,30.387,41.452,27.633,247.8,241,248.4,13,9,19,907,47359.907,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,7,94.428,1:34.428,0,30.057,38.573,25.798,293.2,253.8,245.2,13,10,54,335,47454.335,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,8,95.115,1:35.115,1,29.971,,,304.3,,,13,12,29,450,47549.45,Q1,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,9,1040.182,17:20.182,0,,53.257,33.645,238.7,201.3,199.5,13,29,49,632,48589.632,,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,10,112.384,1:52.384,0,32.789,45.019,34.576,294.6,235.1,231.1,13,31,42,16,48702.016,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,11,97.421,1:37.421,0,30.763,40.581,26.077,302.6,254.2,242.9,13,33,19,437,48799.437,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,12,94.851,1:34.851,1,29.77,,,306.6,,,13,34,54,288,48894.288,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,13,280.718,4:40.718,0,,41.465,28.648,302.6,197.5,252.1,13,39,35,6,49175.006,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,14,92.734,1:32.734,0,29.296,38.005,25.433,304.4,256.2,244.1,13,41,8,740,49268.74,Q2,sessionTimes.m
+10,Pet,V. Petrov,Lotus Renault,5,15,93.518,1:33.518,1,29.915,,,305.6,,,13,42,42,258,49362.258,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,1,,13:00:12,0,,,,,,,13,0,12,0,46812.0,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,2,,13:02:08,0,,43.615,39.5,255.8,236.7,237.2,13,2,7,0,46927.0,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,3,94.705,1:34.705,0,29.638,38.54,26.527,305.7,258.3,237.8,13,3,42,705,47022.705,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,4,102.111,1:42.111,0,33.314,42.093,26.704,228.3,243.7,249.5,13,5,24,816,47124.816,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,5,93.532,1:33.532,0,29.454,38.505,25.573,305.7,252.7,243.6,13,6,58,348,47218.348,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,6,97.7,1:37.700,1,31.536,,,277.6,,,13,8,36,48,47316.048,Q1,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,7,1244.984,20:44.984,0,,46.912,32.357,229.6,233.3,225.7,13,29,21,32,48561.032,,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,8,99.208,1:39.208,0,31.737,41.108,26.363,296.7,242.9,235,13,31,0,240,48660.24,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,9,96.408,1:36.408,0,30.764,39.978,25.666,302.7,251.6,240.5,13,32,36,648,48756.648,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,10,100.473,1:40.473,1,32.678,,,273.9,,,13,34,17,121,48857.121,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,11,303.731,5:03.731,0,,42.511,27.812,230.7,244.2,248.8,13,39,20,852,49160.852,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,12,93.119,1:33.119,0,29.415,38.216,25.488,304.5,252.8,243.2,13,40,54,971,49254.971,Q2,sessionTimes.m
+11,Bar,R. Barrichello,Williams-Cosworth,6,13,100.448,1:40.448,1,29.653,43.415,27.38,302.5,224.9,,13,42,35,419,49355.419,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,1,,13:00:29,0,,,,,,,13,0,29,0,46829.0,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,2,,13:02:16,0,,46.533,28.909,254.3,186.3,246.8,13,2,16,0,46936.0,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,3,94.732,1:34.732,0,29.79,38.801,26.141,303,250.6,246.3,13,3,51,732,47031.732,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,4,108.014,1:48.014,0,35.613,43.816,28.585,283.9,179.3,249.9,13,5,39,746,47139.746,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,5,100.534,1:40.534,0,29.52,41.031,29.983,301.7,213.7,246.8,13,7,20,280,47240.28,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,6,92.702,1:32.702,0,29.271,37.977,25.454,302.8,251.1,245.6,13,8,52,982,47332.982,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,7,103.3,1:43.300,1,33.333,43.333,26.634,265.4,172.4,,13,10,36,282,47436.282,Q1,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,8,1141.864,19:01.864,0,,47.001,31.432,242,205.6,236.1,13,29,38,146,48578.146,,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,9,97.703,1:37.703,0,30.894,40.648,26.161,298,248,241.6,13,31,15,849,48675.849,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,10,104.029,1:44.029,1,33.32,43.943,26.766,248.2,235,,13,32,59,878,48779.878,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,11,309.538,5:09.538,0,,43.612,30.245,257.7,216.7,249.7,13,38,9,416,49089.416,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,12,92.588,1:32.588,0,29.161,38.034,25.393,299.4,251.3,246.8,13,39,41,4,49181.004,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,13,109.687,1:49.687,0,33.419,46.192,30.076,260.8,240.2,251.4,13,41,30,691,49290.691,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,14,92.956,1:32.956,1,29.26,,,303.1,,,13,43,3,647,49383.647,Q2,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,15,580.535,9:40.535,0,,42.617,27.93,269.2,233.5,252.4,13,52,44,182,49964.182,Q3,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,16,91.933,1:31.933,0,29.144,37.6,25.189,301.7,252.5,247.4,13,54,16,115,50056.115,Q3,sessionTimes.m
+12,Mal,P. Maldonado,Williams-Cosworth,6,17,108.342,1:48.342,1,34.904,46.773,26.665,243,203.7,,13,56,4,457,50164.457,Q3,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,1,,13:00:06,0,,,,,,,13,0,6,0,46806.0,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,2,,13:01:51,0,,44.833,28.777,268.8,241.5,239.2,13,1,51,0,46911.0,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,3,95.705,1:35.705,0,30.314,39.281,26.11,305.6,254.5,243.5,13,3,27,705,47007.705,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,4,97.864,1:37.864,0,31.37,39.957,26.537,302.6,254.7,245.9,13,5,5,569,47105.569,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,5,94.683,1:34.683,0,29.798,38.94,25.945,305.9,252.9,246.1,13,6,40,252,47200.252,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,6,94.454,1:34.454,0,30.07,38.726,25.658,305.2,255.9,245.7,13,8,14,706,47294.706,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,7,96.386,1:36.386,1,31.098,,,274.4,,,13,9,51,92,47391.092,Q1,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,8,1258.609,20:58.609,0,,47.418,28.879,233.4,236.7,233.7,13,30,49,701,48649.701,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,9,98.645,1:38.645,0,31.148,41.419,26.078,302.1,244.1,244.2,13,32,28,346,48748.346,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,10,94.872,1:34.872,0,29.97,39.507,25.395,290.6,254.4,247,13,34,3,218,48843.218,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,11,93.672,1:33.672,0,29.525,38.697,25.45,305.1,255.1,246.4,13,35,36,890,48936.89,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,12,97.555,1:37.555,1,30.884,,,295.3,,,13,37,14,445,49034.445,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,13,211.741,3:31.741,0,,41.692,26.371,288.8,241.8,251.6,13,40,46,186,49246.186,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,14,92.617,1:32.617,0,29.29,38.065,25.262,305.7,257,248.3,13,42,18,803,49338.803,Q2,sessionTimes.m
+14,Sut,A. Sutil,Force India-Mercedes,7,15,110.226,1:50.226,1,36.14,46.269,27.817,221.3,213.2,,13,44,9,29,49449.029,Q2,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,1,,13:00:01,0,,,,,,,13,0,1,0,46801.0,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,2,,13:01:45,0,,42.959,28.457,278.2,234,241,13,1,45,0,46905.0,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,3,96.372,1:36.372,0,30.524,39.709,26.139,306.6,253.4,245.5,13,3,21,372,47001.372,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,4,94.893,1:34.893,0,30.011,38.87,26.012,306.6,252.8,242.5,13,4,56,265,47096.265,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,5,94.894,1:34.894,0,30.096,38.889,25.909,306.3,254.4,243.7,13,6,31,159,47191.159,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,6,94.472,1:34.472,0,29.862,38.788,25.822,306.6,254.1,243.2,13,8,5,631,47285.631,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,7,99.384,1:39.384,1,32.186,40.885,26.313,268.7,241.3,,13,9,45,15,47385.015,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,8,294.081,4:54.081,1,,41.892,33.383,281.2,225.2,,13,14,39,96,47679.096,Q1,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,9,962.261,16:02.261,1,,46.329,31.62,232.2,221.4,,13,30,41,357,48641.357,Q2,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,10,496.969,8:16.969,0,,42.204,27.598,289,236.2,250.2,13,38,58,326,49138.326,Q2,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,11,92.569,1:32.569,0,29.241,37.976,25.352,304.8,255.6,246.5,13,40,31,895,49231.895,Q2,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,12,105.205,1:45.205,1,29.873,42.526,32.806,305.3,234.1,,13,42,17,100,49337.1,Q2,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,13,635.505,10:35.505,0,,43.066,29.29,278.8,237.4,252.5,13,52,52,605,49972.605,Q3,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,14,91.929,1:31.929,0,29.178,37.588,25.163,306.2,258.5,246.5,13,54,24,534,50064.534,Q3,sessionTimes.m
+15,Dir,P. Di resta,Force India-Mercedes,7,15,108.733,1:48.733,1,34.562,43.897,30.274,255.2,237.3,,13,56,13,267,50173.267,Q3,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,1,,13:01:18,0,,,,,,,13,1,18,0,46878.0,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,2,,13:03:02,0,,42.576,28.418,230.4,241.1,243.2,13,3,2,0,46982.0,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,3,95.037,1:35.037,0,30.213,38.73,26.094,296.7,254.2,244.8,13,4,37,37,47077.037,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,4,100.348,1:40.348,0,31.254,40.876,28.218,270.4,246,248.4,13,6,17,385,47177.385,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,5,94.324,1:34.324,0,29.879,38.584,25.861,298.6,255.3,245.3,13,7,51,709,47271.709,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,6,99.074,1:39.074,1,30.267,41.688,27.119,293.9,242.3,,13,9,30,783,47370.783,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,7,274.111,4:34.111,1,,42.674,28.041,288,249.1,,13,14,4,894,47644.894,Q1,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,8,976.945,16:16.945,0,,45.768,29.232,214.2,229,236.8,13,30,21,839,48621.839,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,9,98.488,1:38.488,0,30.288,41.863,26.337,296,251,243.1,13,32,0,327,48720.327,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,10,95.896,1:35.896,0,29.881,40.086,25.929,297.7,254.1,243.9,13,33,36,223,48816.223,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,11,100.145,1:40.145,1,30.545,43.754,25.846,282.1,237.3,,13,35,16,368,48916.368,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,12,272.172,4:32.172,0,,40.886,27.482,281.6,241.9,254.5,13,39,48,540,49188.54,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,13,92.399,1:32.399,0,29.083,37.772,25.544,298,257,242.9,13,41,21,939,49281.939,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,14,106.189,1:46.189,1,31.891,40.952,33.346,287,241.2,,13,43,8,128,49388.128,Q2,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,15,658.211,10:58.211,0,,41.155,27.622,261.1,240.7,253.4,13,54,6,339,50046.339,Q3,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,16,92.128,1:32.128,0,29.011,37.748,25.369,303.6,250.1,247.3,13,55,38,467,50138.467,Q3,sessionTimes.m
+16,Kob,K. Kobayashi,Sauber-Ferrari,8,17,112.519,1:52.519,1,32.68,47.296,32.543,222.1,197,,13,57,30,986,50250.986,Q3,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,1,,13:01:32,0,,,,,,,13,1,32,0,46892.0,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,2,,13:03:10,0,,40.856,26.589,282,241.1,245.7,13,3,10,0,46990.0,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,3,96.688,1:36.688,0,31.166,39.1,26.422,297.2,239.7,248.2,13,4,47,688,47087.688,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,4,94.994,1:34.994,0,30.02,38.91,26.064,299.5,247.1,244.1,13,6,22,682,47182.682,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,5,94.145,1:34.145,0,29.82,38.636,25.689,302.6,247.5,245.4,13,7,56,827,47276.827,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,6,99.371,1:39.371,1,29.967,41.217,28.187,301.5,242.2,,13,9,36,198,47376.198,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,7,291.084,4:51.084,1,,40.728,36.087,271.4,243.7,,13,14,27,282,47667.282,Q1,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,8,938.609,15:38.609,0,,50.067,31.058,270.7,175.4,225.9,13,30,5,891,48605.891,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,9,99.563,1:39.563,0,30.975,41.843,26.745,298.2,237.7,242.7,13,31,45,454,48705.454,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,10,96.221,1:36.221,0,30.06,40.347,25.814,300.1,247.2,243.9,13,33,21,675,48801.675,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,11,102.38,1:42.380,1,32.607,41.342,28.431,279.2,238.3,,13,35,4,55,48904.055,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,12,261.515,4:21.515,0,,42.412,26.813,254.8,236.4,252.7,13,39,25,570,49165.57,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,13,92.624,1:32.624,0,29.443,37.833,25.348,300.8,256,247.6,13,40,57,194,49257.194,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,14,92.749,1:32.749,0,29.463,37.974,25.312,300.8,255,245.9,13,42,29,943,49349.943,Q2,sessionTimes.m
+17,Per,S. Perez,Sauber-Ferrari,8,15,131.219,2:11.219,1,42.812,54.227,34.18,166.6,196.1,,13,44,41,162,49481.162,Q2,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,1,,13:01:00,0,,,,,,,13,1,0,0,46860.0,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,2,,13:02:44,0,42.357,29.948,,242.5,246.5,,13,2,43,0,46963.0,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,3,95.992,1:35.992,0,30.161,39.601,26.23,299.4,242.1,245.9,13,4,19,992,47059.992,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,4,102.374,1:42.374,0,30.52,43.467,28.387,299.4,227.8,251.5,13,6,2,366,47162.366,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,5,95.749,1:35.749,0,29.964,39.467,26.318,299.6,239.5,244.8,13,7,38,115,47258.115,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,6,95.698,1:35.698,1,30.156,,,301.8,,,13,9,13,813,47353.813,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,7,319.627,5:19.627,0,,40.2,35.302,292.8,246.8,143.9,13,14,33,440,47673.44,Q1,sessionTimes.m
+18,Bue,S. Buemi,Toro Rosso-Ferrari,9,8,165.339,2:45.339,1,54.63,72.661,38.048,135.2,138.9,,13,17,18,779,47838.779,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,1,,13:01:37,0,,,,,,,13,1,37,0,46897.0,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,2,,13:03:16,0,,41.459,27.208,277,244.6,247.7,13,3,16,0,46996.0,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,3,95.5,1:35.500,0,30.122,39.302,26.076,298.9,245,248.2,13,4,52,500,47092.5,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,4,95.697,1:35.697,0,30.15,39.378,26.169,300.5,243.2,248.5,13,6,28,197,47188.197,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,5,95.245,1:35.245,0,29.924,39.184,26.137,301,249.3,246.3,13,8,3,442,47283.442,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,6,96.297,1:36.297,1,30.291,39.767,26.239,301,247.1,,13,9,39,739,47379.739,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,7,280.758,4:40.758,0,,41.056,41.53,238.1,248.6,136.3,13,14,20,497,47660.497,Q1,sessionTimes.m
+19,Alg,J. Alguersuari,Toro Rosso-Ferrari,9,8,177.114,2:57.114,1,55.391,78.111,43.612,149.5,127.2,,13,17,17,611,47837.611,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,1,,13:00:05,0,,,,,,,13,0,5,0,46805.0,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,2,,13:01:48,0,,41.668,29.761,286.7,240.5,242.1,13,1,47,0,46907.0,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,3,95.677,1:35.677,0,30.236,39.198,26.243,297.7,246.2,243.6,13,3,23,677,47003.677,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,4,94.923,1:34.923,0,29.98,38.949,25.994,298,246.1,244.7,13,4,58,600,47098.6,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,5,97.655,1:37.655,1,31.771,,,277.8,,,13,6,36,255,47196.255,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,6,513.953,8:33.953,1,,46.275,34.695,281.8,211.5,,13,15,10,208,47710.208,Q1,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,7,1336.961,22:16.961,0,,41.545,26.728,271.4,240.5,242.8,13,37,27,169,49047.169,Q2,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,8,94.94,1:34.940,0,29.865,39.044,26.031,296.7,244.5,242.5,13,39,2,109,49142.109,Q2,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,9,94.821,1:34.821,0,29.825,38.901,26.095,295.7,244.3,241.1,13,40,37,930,49237.93,Q2,sessionTimes.m
+20,Kov,H. Kovalainen,Team Lotus,10,10,97.436,1:37.436,1,29.898,39.559,27.979,297,232.2,,13,42,15,366,49335.366,Q2,sessionTimes.m
+21,Tru,J. Trulli,Team Lotus,10,1,,13:00:14,0,,,,,,,13,0,14,0,46814.0,Q1,sessionTimes.m
+21,Tru,J. Trulli,Team Lotus,10,2,,13:02:06,0,,44.628,34.621,264.6,222.1,226.8,13,2,6,0,46926.0,Q1,sessionTimes.m
+21,Tru,J. Trulli,Team Lotus,10,3,96.456,1:36.456,0,30.49,39.209,26.757,294.2,245.9,237.1,13,3,42,456,47022.456,Q1,sessionTimes.m
+21,Tru,J. Trulli,Team Lotus,10,4,96.962,1:36.962,1,30.412,39.506,27.044,294.7,243.1,,13,5,19,418,47119.418,Q1,sessionTimes.m
+21,Tru,J. Trulli,Team Lotus,10,5,629.641,10:29.641,1,,52.834,41.937,186,151.6,,13,15,49,59,47749.059,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,1,,13:00:15,0,,,,,,,13,0,15,0,46815.0,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,2,,13:02:11,0,,46.336,32.208,236.8,215.5,222.2,13,2,11,0,46931.0,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,3,98.581,1:38.581,0,31.181,40.331,27.069,295,244.9,236.5,13,3,50,581,47030.581,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,4,102.76,1:42.760,0,30.933,43.621,28.206,296.7,231,230.1,13,5,33,341,47133.341,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,5,98.059,1:38.059,0,30.621,40.454,26.984,297.1,241.4,236.6,13,7,11,400,47231.4,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,6,100.79,1:40.790,1,32.461,,,285.4,,,13,8,52,190,47332.19,Q1,sessionTimes.m
+22,Ric,D. Ricciardo,HRT-Cosworth,11,7,478.715,7:58.715,1,,71.901,46.712,168.3,122.9,,13,16,50,905,47810.905,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,1,,13:00:18,0,,,,,,,13,0,18,0,46818.0,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,2,,13:02:09,0,,45.669,32.69,275.6,230,221.9,13,2,10,0,46930.0,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,3,99.11,1:39.110,0,31.25,40.658,27.202,294.2,233.2,236.4,13,3,49,110,47029.11,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,4,98.137,1:38.137,0,30.65,40.347,27.14,294.1,238.8,234.1,13,5,27,247,47127.247,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,5,103.257,1:43.257,0,30.655,44.215,28.387,294.7,223.4,233.6,13,7,10,504,47230.504,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,6,97.484,1:37.484,0,30.553,40.164,26.767,294,240.6,237.3,13,8,47,988,47327.988,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,7,124.396,2:04.396,1,37.914,53.548,32.934,200,171.4,,13,10,52,384,47452.384,Q1,sessionTimes.m
+23,Liu,V. Liuzzi,HRT-Cosworth,11,8,347.655,5:47.655,1,,68.282,42.051,183.4,125.7,,13,16,40,39,47800.039,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,1,,13:01:05,0,,,,,,,13,1,5,0,46865.0,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,2,,13:02:52,0,,43.021,32.401,247.6,218.1,234.1,13,2,51,0,46971.0,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,3,98.786,1:38.786,0,31.762,40.233,26.791,295.8,240.4,233.3,13,4,30,786,47070.786,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,4,96.564,1:36.564,0,30.242,39.677,26.645,298.8,241.5,234.3,13,6,7,350,47167.35,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,5,96.203,1:36.203,0,30.303,39.515,26.385,298.5,241.8,235.9,13,7,43,553,47263.553,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,6,99.597,1:39.597,1,31.543,,,281,,,13,9,23,150,47363.15,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,7,289.773,4:49.773,0,,43.372,36.313,262,233.7,119.7,13,14,12,923,47652.923,Q1,sessionTimes.m
+24,Glo,T. Glock,Virgin Cosworth,12,8,182.666,3:02.666,1,58.838,80.134,43.694,151.3,127.4,,13,17,15,589,47835.589,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,1,,13:00:04,0,,,,,,,13,0,4,0,46804.0,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,2,,13:01:54,0,,44.77,30.366,256.5,230.3,230.5,13,1,53,0,46913.0,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,3,97.921,1:37.921,0,30.892,39.973,27.056,298.5,238.8,231,13,3,31,921,47011.921,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,4,97.154,1:37.154,0,30.676,39.659,26.819,298.5,242.9,229.3,13,5,9,75,47109.075,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,5,97.227,1:37.227,0,30.525,39.693,27.009,298.6,238.5,229.1,13,6,46,302,47206.302,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,6,106.387,1:46.387,1,33.976,42.657,29.754,274.5,232,,13,8,32,689,47312.689,Q1,sessionTimes.m
+25,Dam,J. D'ambrosio,Virgin Cosworth,12,7,416.729,6:56.729,1,,47.302,41.523,249.5,185.1,,13,15,29,418,47729.418,Q1,sessionTimes.m

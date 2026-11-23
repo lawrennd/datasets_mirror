@@ -1,0 +1,312 @@
+{
+  "dataset": "f1_2011_practice_qualifying",
+  "year": 2011,
+  "grain": "all_laps",
+  "description": "All practice and qualifying laps for the 2011 Formula 1 season, curated for pods / datasets_mirror.",
+  "grands_prix": [
+    {
+      "grand_prix": "Australia",
+      "folder": "0327_Australia",
+      "date_code": "0327",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 422,
+        "FP2": 695,
+        "FP3": 354,
+        "Q": 361
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Malaysia",
+      "folder": "0410_Malaysia",
+      "date_code": "0410",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 510,
+        "FP2": 587,
+        "FP3": 385,
+        "Q": 298
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "China",
+      "folder": "0417_China",
+      "date_code": "0417",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 482,
+        "FP2": 663,
+        "FP3": 397,
+        "Q": 336
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Turkey",
+      "folder": "0508_Turkey",
+      "date_code": "0508",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 290,
+        "FP2": 722,
+        "FP3": 439,
+        "Q": 286
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Spain",
+      "folder": "0522_Spain",
+      "date_code": "0522",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 554,
+        "FP2": 823,
+        "FP3": 400,
+        "Q": 260
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Monaco",
+      "folder": "0529_Monaco",
+      "date_code": "0529",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 574,
+        "FP2": 924,
+        "FP3": 432,
+        "Q": 437
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Canada",
+      "folder": "0612_Canada",
+      "date_code": "0612",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 633,
+        "FP2": 737,
+        "FP3": 495,
+        "Q": 438
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Europe",
+      "folder": "0626_Europe",
+      "date_code": "0626",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 523,
+        "FP2": 711,
+        "FP3": 423,
+        "Q": 347
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "GreatBritain",
+      "folder": "0710_GreatBritain",
+      "date_code": "0710",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 489,
+        "FP2": 286,
+        "FP3": 486,
+        "Q": 340
+      },
+      "q_window_source": "sessionTimes.m"
+    },
+    {
+      "grand_prix": "Germany",
+      "folder": "0724_Germany",
+      "date_code": "0724",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 613,
+        "FP2": 729,
+        "FP3": 454,
+        "Q": 365
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Hungary",
+      "folder": "0731_Hungary",
+      "date_code": "0731",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 588,
+        "FP2": 830,
+        "FP3": 449,
+        "Q": 331
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Belgium",
+      "folder": "0828_Belgium",
+      "date_code": "0828",
+      "files": {
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP2": 473,
+        "FP3": 299,
+        "Q": 416
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Italy",
+      "folder": "0911_Italy",
+      "date_code": "0911",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 547,
+        "FP2": 771,
+        "FP3": 486,
+        "Q": 388
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Singapore",
+      "folder": "0925_Singapore",
+      "date_code": "0925",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 347,
+        "FP2": 618,
+        "FP3": 408,
+        "Q": 283
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Japan",
+      "folder": "1009_Japan",
+      "date_code": "1009",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 518,
+        "FP2": 712,
+        "FP3": 406,
+        "Q": 273
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "Korea",
+      "folder": "1016_Korea",
+      "date_code": "1016",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 204,
+        "FP2": 606,
+        "FP3": 492,
+        "Q": 284
+      },
+      "q_window_source": "inferred_gaps"
+    },
+    {
+      "grand_prix": "India",
+      "folder": "1030_India",
+      "date_code": "1030",
+      "files": {
+        "FP1": "FP1_laps.csv",
+        "FP2": "FP2_laps.csv",
+        "FP3": "FP3_laps.csv",
+        "Q": "Q_laps.csv"
+      },
+      "n_laps": {
+        "FP1": 572,
+        "FP2": 796,
+        "FP3": 484,
+        "Q": 392
+      },
+      "q_window_source": "inferred_gaps"
+    }
+  ]
+}
