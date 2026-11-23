@@ -1,8 +1,7 @@
 # f1_2011_practice_qualifying
 
 Full per-lap numeric tables for 2011 Formula 1 practice and qualifying,
-derived from weekend Sector Analysis timing used in the University of
-Sheffield / Ferrari research collaboration on qualifying cut-off prediction.
+curated for research and teaching demos of practice→qualifying prediction.
 
 ## Contents
 
@@ -22,24 +21,19 @@ for the first out-lap marker). Downstream loaders can filter with
 
 ## Provenance
 
-- Source: 2011 Sector Analysis `.mat` tables (same family of files loaded by
-  `getSectorAnalysis` in the historical MATLAB demos).
-- Sheffield–Ferrari confidentiality agreement (July 2011): confidentiality
-  obligations limited to five years from receipt of Information.
-- Original timing sheets carried Formula One World Championship Ltd copyright
-  notices; this pack redistributes curated numeric summaries for research and
-  teaching.
-- No Ferrari trademarks or branded PDFs/images are included.
+- Derived from 2011 Formula 1 weekend timing used in University of Sheffield
+  research on qualifying cut-off prediction.
+- This pack redistributes curated numeric summaries for research and teaching.
 - Not an official FIA or Formula 1 product.
 
 ## Qualifying windows
 
-Where `darwinMatlab/sessionTimes.m` defines Q1/Q2/Q3 clocks for a race,
+Where historical session clocks are known for a race,
 `q_window_source=sessionTimes.m`. For later 2011 rounds without those clocks,
 windows are inferred from multi-minute gaps in flying-lap timestamps
 (`inferred_gaps`). See `manifest.json`.
 
 ## Generation
 
-Offline script (not shipped in pods):
+Offline curation script (not shipped in pods):
 `notebook/scripts/curate_f1_2011_practice_qualifying.py`.
